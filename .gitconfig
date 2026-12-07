@@ -1,0 +1,6 @@
+[user]
+	name = Nabil Sari
+	email = nabil35-eng@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
